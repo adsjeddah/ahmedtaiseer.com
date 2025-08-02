@@ -300,17 +300,19 @@ const CaseStudies = () => {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.8, delay: 0.8 }}
           className="text-center mt-12"
         >
           <p className="text-xl text-gray-300 mb-6">
-            هل تريد أن تكون قصة النجاح التالية؟
+            كل هذه النجاحات تحققت بنموذج الدفع القائم على النتائج
+            <br />
+            <span className="text-2xl font-bold text-primary-400">عملائي لم يدفعوا إلا بعد تحقيق المبيعات</span>
           </p>
           <a
             href="#contact"
             className="inline-block bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-primary-500/25"
           >
-            احصل على استشارة مجانية
+            كن قصة النجاح التالية - بدون مخاطرة
           </a>
         </motion.div>
       </div>

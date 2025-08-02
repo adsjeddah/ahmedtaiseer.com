@@ -182,17 +182,19 @@ const Contact = () => {
             </div>
 
             <div className="glass rounded-lg p-8 bg-gradient-to-br from-primary-900/20 to-secondary-900/20">
-              <h4 className="text-xl font-bold mb-2">استشارة مجانية</h4>
+              <h4 className="text-xl font-bold mb-2">ابدأ بدون أي مخاطرة</h4>
               <p className="text-gray-300 mb-4">
-                احصل على تحليل مجاني لحملاتك الحالية واكتشف فرص النمو المتاحة
+                احصل على تحليل مجاني لمتجرك واكتشف إمكانيات النمو
+                <br />
+                <span className="text-lg font-semibold text-primary-400">لن تدفع شيئاً حتى تحقق مبيعات</span>
               </p>
               <a
-                href="https://wa.me/971558164922?text=مرحبا، أريد الحصول على استشارة مجانية"
+                href="https://wa.me/971558164922?text=مرحبا، أريد معرفة المزيد عن نموذج الدفع القائم على النتائج"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105"
               >
-                احجز استشارتك الآن
+                ابدأ رحلة النجاح الآن
               </a>
             </div>
           </motion.div>

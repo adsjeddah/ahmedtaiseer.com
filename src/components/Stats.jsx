@@ -7,28 +7,28 @@ import { FaDollarSign, FaBriefcase, FaTrophy, FaUsers } from 'react-icons/fa'
 const stats = [
   {
     icon: <FaDollarSign className="text-4xl mb-4" />,
-    value: 3.2,
+    value: 5.5,
     suffix: 'M+',
     label: 'ميزانية إعلانية',
     color: 'text-green-400',
   },
   {
     icon: <FaBriefcase className="text-4xl mb-4" />,
-    value: 9,
+    value: 11,
     suffix: '+',
     label: 'سنوات خبرة',
     color: 'text-primary-400',
   },
   {
     icon: <FaTrophy className="text-4xl mb-4" />,
-    value: 150,
+    value: 1800,
     suffix: '+',
     label: 'حملة ناجحة',
     color: 'text-yellow-400',
   },
   {
     icon: <FaUsers className="text-4xl mb-4" />,
-    value: 85,
+    value: 200,
     suffix: '+',
     label: 'عميل راضي',
     color: 'text-secondary-400',

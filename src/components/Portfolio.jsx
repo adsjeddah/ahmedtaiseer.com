@@ -146,15 +146,15 @@ const Portfolio = () => {
         >
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div>
-              <h3 className="text-3xl font-bold text-primary-400">12+</h3>
+              <h3 className="text-3xl font-bold text-primary-400">200+</h3>
               <p className="text-gray-400">شريك نجاح</p>
             </div>
             <div>
-              <h3 className="text-3xl font-bold text-secondary-400">150+</h3>
+              <h3 className="text-3xl font-bold text-secondary-400">1800+</h3>
               <p className="text-gray-400">حملة ناجحة</p>
             </div>
             <div>
-              <h3 className="text-3xl font-bold text-yellow-400">3.2M+</h3>
+              <h3 className="text-3xl font-bold text-yellow-400">5.5M+</h3>
               <p className="text-gray-400">دولار ميزانية</p>
             </div>
             <div>

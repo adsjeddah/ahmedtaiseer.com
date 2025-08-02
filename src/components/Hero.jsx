@@ -58,10 +58,10 @@ const Hero = () => {
               خبير إدارة الحملات الإعلانية الرقمية
             </h2>
             <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-400 mb-8 sm:mb-12 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              أكثر من 9 سنوات من الخبرة في إدارة الحملات الإعلانية
+              أكثر من 11 سنة من الخبرة في إدارة الحملات الإعلانية
               <br />
               مع ميزانية إجمالية تتجاوز 
-              <span className="text-primary-400 font-bold"> 3.2 مليون دولار </span>
+              <span className="text-primary-400 font-bold"> 5.5 مليون دولار </span>
               على جميع المنصات الرقمية
             </p>
 
@@ -73,15 +73,15 @@ const Hero = () => {
             >
               <div className="glass px-4 sm:px-6 py-2 sm:py-3 rounded-full flex items-center gap-2 text-sm sm:text-base">
                 <FaRocket className="text-primary-400" />
-                <span>نتائج مضمونة</span>
+                <span>لا تدفع إلا عند البيع</span>
               </div>
               <div className="glass px-4 sm:px-6 py-2 sm:py-3 rounded-full flex items-center gap-2 text-sm sm:text-base">
                 <FaChartLine className="text-secondary-400" />
-                <span>ROI عالي</span>
+                <span>ROI مضمون</span>
               </div>
               <div className="glass px-4 sm:px-6 py-2 sm:py-3 rounded-full flex items-center gap-2 text-sm sm:text-base">
                 <FaAward className="text-yellow-400" />
-                <span>خبرة معتمدة</span>
+                <span>شراكة في النجاح</span>
               </div>
             </motion.div>
 
@@ -95,7 +95,7 @@ const Hero = () => {
                 href="#contact"
                 className="bg-primary-600 hover:bg-primary-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-base sm:text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-primary-500/25 text-center"
               >
-                ابدأ حملتك الآن
+                ابدأ بدون مخاطرة
               </a>
               <a
                 href="#services"
@@ -136,7 +136,7 @@ const Hero = () => {
                 {/* Video title overlay */}
                 <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-6 bg-gradient-to-t from-dark-900/90 to-transparent">
                   <h3 className="text-lg sm:text-xl font-semibold mb-1">شاهد قصة نجاحي</h3>
-                  <p className="text-sm sm:text-base text-gray-300">كيف حققت نتائج استثنائية لأكثر من 150 عميل</p>
+                  <p className="text-sm sm:text-base text-gray-300">كيف حققت نتائج استثنائية لأكثر من 200 عميل</p>
                 </div>
               </div>
 

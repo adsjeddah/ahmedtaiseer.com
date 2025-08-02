@@ -3,10 +3,10 @@ import { FaCheckCircle, FaUsers, FaDollarSign, FaTrophy } from 'react-icons/fa'
 
 const TrustBar = () => {
   const items = [
-    { icon: <FaUsers />, text: '150+ عميل سعيد' },
-    { icon: <FaDollarSign />, text: '3.2M+ دولار ميزانية مدارة' },
+    { icon: <FaUsers />, text: '200+ عميل سعيد' },
+    { icon: <FaDollarSign />, text: '5.5M+ دولار ميزانية مدارة' },
     { icon: <FaTrophy />, text: '98% نسبة رضا العملاء' },
-    { icon: <FaCheckCircle />, text: 'ضمان استرداد الأموال' },
+    { icon: <FaCheckCircle />, text: 'تدفع فقط عند البيع' },
   ]
 
   return (

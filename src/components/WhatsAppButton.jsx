@@ -5,7 +5,7 @@ import { FaWhatsapp } from 'react-icons/fa'
 const WhatsAppButton = () => {
   return (
     <motion.a
-      href="https://wa.me/971558164922?text=مرحبا، أريد الاستفسار عن خدمات إدارة الحملات الإعلانية"
+      href="https://wa.me/971558164922?text=مرحبا، أريد معرفة المزيد عن نموذج الدفع القائم على النتائج - لا أدفع إلا عند البيع"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-8 left-8 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
